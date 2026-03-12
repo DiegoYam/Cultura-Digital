@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="utf-8">
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <link rel="icon" type="text/css" href="img/icono.png">
+ <title>CULTURA DIGITAL RESPONSABLE</title>
+
+<link rel="stylesheet" type="text/css" href="css/estilo.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+<header>
+<h1 class="titulo">CULTURA DIGITAL RESPONSABLE</h1>
+
+ <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+
+<nav id="navMenu">
+ <ul>
+  <li><a href="index.html">Inicio</a></li>
+  <li><a href="problema.html">Problema</a></li>
+  <li><a href="datos.html">Datos y contexto</a></li>
+  <li><a href="soluciones.html">Soluciones</a></li>
+  <li><a href="recursos.html">Recursos</a></li>
+  <li><a href="contacto.html">Contacto</a></li>
+ </ul>
+</nav>
+
+<section class="slider">
+  <div class="slides">
+   <div class="slide active">
+    <img src="img/slide1.png">
+   </div>
+   <div class="slide">
+    <img src="img/slide2.png">
+   </div>
+   <div class="slide">
+    <img src="img/slide3.png">
+   </div>
+  </div>
+ </section>
+</header>
+
+<div class="container">
+ <div class="main-content">
+  <h2>Soluciones y concientización</h2>
+  <div class="soluciones-grid">
+   <div class="sol-card">
+    <h3>Reducir tiempo de pantalla</h3>
+
+    <p>
+    ¿Sabías que cada hora extra frente a la pantalla puede afectar tu
+    descanso y concentración? Limitar el uso de redes sociales a
+    <strong>2 horas al día</strong> puede ayudarte a mejorar tu sueño,
+    tu rendimiento escolar y tu bienestar mental.
+    </p>
+
+    <p>
+    Intenta el reto <strong>"24 horas sin scroll"</strong> y dedica ese
+    tiempo a convivir con tu familia, practicar un hobby o hacer ejercicio.
+    Tu mente y tu cuerpo lo agradecerán.
+    </p>
+
+   </div>
+
+
+   <div class="sol-card">
+
+    <h3>Usar contraseñas seguras</h3>
+
+    <p>
+    Una contraseña débil puede permitir que otras personas accedan
+    fácilmente a tus cuentas personales. Utiliza contraseñas de
+    <strong>más de 12 caracteres</strong> combinando letras,
+    números y símbolos.
+    </p>
+
+    <p>
+    También puedes activar la <strong>verificación en dos pasos (2FA)</strong>
+    para proteger mejor tus cuentas. Recuerda: tu información personal
+    es valiosa y debes cuidarla.
+    </p>
+
+   </div>
+
+
+   <div class="sol-card">
+
+    <h3>Mantener respeto en línea</h3>
+
+    <p>
+    Las palabras que escribimos en internet también tienen impacto
+    en otras personas. Antes de comentar o publicar algo pregúntate:
+    <strong>¿es necesario?, ¿es respetuoso?, ¿ayuda a alguien?</strong>
+    </p>
+
+    <p>
+    Promover un ambiente respetuoso en redes sociales ayuda a prevenir
+    el ciberacoso y crea espacios digitales más seguros para todos.
+    </p>
+
+   </div>
+
+
+   <div class="sol-card">
+
+    <h3>Construir una identidad digital positiva</h3>
+
+    <p>
+    Todo lo que publicas en internet forma parte de tu
+    <strong>identidad digital</strong>. Comparte contenido que
+    refleje tus intereses, habilidades y logros personales.
+    </p>
+
+    <p>
+    Tener una presencia digital positiva puede abrir oportunidades
+    académicas y profesionales en el futuro.
+    </p>
+   </div>
+  </div>
+ </div>
+</div>
+
+<footer>
+ <p>Derechos de autor &copy; 2026 - Proyecto Social: Cultura digital responsable</p>
+</footer>
+
+<div class="floating-social">
+ <a href="https://www.facebook.com/groups/2829084200590800" target="_blank">
+  <i class="fab fa-facebook-f"></i>
+ </a>
+ <a href="https://www.instagram.com/culturadigitalmcr/" target="_blank">
+  <i class="fab fa-instagram"></i>
+ </a>
+</div>
+
+<script>
+
+document.addEventListener("DOMContentLoaded",function(){
+
+ var slides = document.querySelector(".slides");
+ var slide = document.querySelectorAll(".slide");
+ var index = 0;
+ setInterval(function(){
+  index++;
+  if(index >= slide.length){
+   index = 0;
+  }
+  slides.style.transform = "translateX(-"+(index*100)+"%)";
+ },3000);
+});
+
+function toggleMenu(){
+ var menu = document.getElementById("navMenu");
+ menu.classList.toggle("responsive");
+}
+</script>
+
+<a href="index.html" class="btn-inicio">
+ <i class="fas fa-arrow-up"></i>
+</a>
+
+</body>
+</html>

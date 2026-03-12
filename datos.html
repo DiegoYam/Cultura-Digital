@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="utf-8">
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <link rel="icon" type="text/css" href="img/icono.png">
+ <title>CULTURA DIGITAL RESPONSABLE</title>
+
+<link rel="stylesheet" type="text/css" href="css/estilo.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+<header>
+<h1 class="titulo">CULTURA DIGITAL RESPONSABLE</h1>
+
+ <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+
+<nav id="navMenu">
+ <ul>
+  <li><a href="index.html">Inicio</a></li>
+  <li><a href="problema.html">Problema</a></li>
+  <li><a href="datos.html">Datos y contexto</a></li>
+  <li><a href="soluciones.html">Soluciones</a></li>
+  <li><a href="recursos.html">Recursos</a></li>
+  <li><a href="contacto.html">Contacto</a></li>
+ </ul>
+</nav>
+
+<section class="slider">
+  <div class="slides">
+   <div class="slide active">
+    <img src="img/slide1.png">
+   </div>
+   <div class="slide">
+    <img src="img/slide2.png">
+   </div>
+   <div class="slide">
+    <img src="img/slide3.png">
+   </div>
+  </div>
+ </section>
+</header>
+
+<div class="container">
+ <div class="main-content">
+  <h2>Datos y contexto</h2>
+  <div class="info-section">
+   <div class="info-text">
+    <h3>Tiempo en redes sociales</h3>
+
+    <p>
+    En México, los jóvenes de entre 12 y 17 años pasan en promedio
+    aproximadamente <strong>4.7 horas al día frente a pantallas</strong>
+    con acceso a internet, según datos del INEGI. Una gran parte de ese
+    tiempo se dedica al uso de redes sociales y plataformas digitales.
+    </p>
+
+    <p>
+    Entre las aplicaciones más utilizadas se encuentran
+    <strong>YouTube, WhatsApp, Instagram y Facebook</strong>. En promedio,
+    los adolescentes pasan alrededor de 63 minutos en YouTube, 51 minutos
+    en WhatsApp y cerca de 47 minutos en Instagram o Facebook diariamente.
+    Este aumento en el tiempo de uso ha contribuido a una mayor
+    hiperconectividad en la Generación Z.
+    </p>
+
+
+
+    <h3>Efectos del exceso de pantallas</h3>
+
+    <p>
+    Diversos estudios indican que pasar más de <strong>4 horas diarias
+    frente a pantallas</strong> puede aumentar el riesgo de problemas
+    emocionales como ansiedad y depresión en adolescentes.
+    </p>
+
+    <p>
+    Además, el uso excesivo de dispositivos electrónicos puede provocar
+    alteraciones en el sueño, como insomnio o menor calidad de descanso.
+    Esto afecta la concentración, la memoria y el rendimiento escolar,
+    ya que interfiere con el ciclo natural de sueño y descanso.
+    </p>
+
+
+
+    <h3>Riesgos de seguridad digital</h3>
+
+    <p>
+    En el entorno digital también existen riesgos importantes. Estudios
+    indican que aproximadamente <strong>el 45% de los jóvenes ha
+    experimentado algún tipo de amenaza digital</strong>, como acoso en
+    línea, contacto con desconocidos o exposición a contenido agresivo.
+    </p>
+
+    <p>
+    En Latinoamérica, se estima que <strong>3 de cada 4 adolescentes
+    desconocen los riesgos del internet</strong>. Además, cerca del 40%
+    ha interactuado con personas desconocidas en línea y un 15% ha
+    recibido solicitudes de imágenes comprometedoras.
+    </p>
+   </div>
+   <div class="info-image">
+    <img src="img/imagen3.jpeg" alt="Datos sobre el uso de redes sociales">
+   </div>
+  </div>
+ </div>
+</div>
+
+<div class="impacto-digital">
+ <h2 class="impacto-titulo">REFLEXIONA</h2>
+ <div class="impacto-numero">4.7</div>
+ <p class="impacto-tiempo">horas al día frente a pantallas</p>
+ <p class="impacto-texto">
+ Los jóvenes pueden pasar más de <strong>30 horas a la semana</strong>
+ conectados a internet. El uso excesivo de redes sociales puede
+ afectar el sueño, la concentración y la salud mental.
+ </p>
+ <p class="impacto-pregunta">
+ ¿Cuántas horas pasas tú realmente en redes sociales cada día?
+ </p>
+</div>
+
+<footer>
+ <p>Derechos de autor &copy; 2026 - Proyecto Social: Cultura digital responsable</p>
+</footer>
+
+<div class="floating-social">
+ <a href="https://www.facebook.com/groups/2829084200590800" target="_blank">
+  <i class="fab fa-facebook-f"></i>
+ </a>
+ <a href="https://www.instagram.com/yamdiego_/" target="_blank">
+  <i class="fab fa-instagram"></i>
+ </a>
+</div>
+
+<script>
+
+document.addEventListener("DOMContentLoaded",function(){
+
+ var slides = document.querySelector(".slides");
+ var slide = document.querySelectorAll(".slide");
+ var index = 0;
+ setInterval(function(){
+  index++;
+  if(index >= slide.length){
+   index = 0;
+  }
+  slides.style.transform = "translateX(-"+(index*100)+"%)";
+ },3000);
+});
+
+function toggleMenu(){
+ var menu = document.getElementById("navMenu");
+ menu.classList.toggle("responsive");
+}
+</script>
+
+<a href="index.html" class="btn-inicio">
+ <i class="fas fa-arrow-up"></i>
+</a>
+
+</body>
+</html>

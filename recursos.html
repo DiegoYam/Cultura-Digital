@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="utf-8">
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <link rel="icon" type="text/css" href="img/icono.png">
+ <title>CULTURA DIGITAL RESPONSABLE</title>
+
+<link rel="stylesheet" type="text/css" href="css/estilo.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+<header>
+<h1 class="titulo">CULTURA DIGITAL RESPONSABLE</h1>
+
+ <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+
+<nav id="navMenu">
+ <ul>
+  <li><a href="index.html">Inicio</a></li>
+  <li><a href="problema.html">Problema</a></li>
+  <li><a href="datos.html">Datos y contexto</a></li>
+  <li><a href="soluciones.html">Soluciones</a></li>
+  <li><a href="recursos.html">Recursos</a></li>
+  <li><a href="contacto.html">Contacto</a></li>
+ </ul>
+</nav>
+
+<section class="slider">
+  <div class="slides">
+   <div class="slide active">
+    <img src="img/slide1.png">
+   </div>
+   <div class="slide">
+    <img src="img/slide2.png">
+   </div>
+   <div class="slide">
+    <img src="img/slide3.png">
+   </div>
+  </div>
+ </section>
+</header>
+
+<div class="container">
+ <div class="main-content">
+  <h2>Recursos y enlaces de apoyo</h2>
+
+  <p class="intro-recursos">
+  Si deseas aprender más sobre el uso responsable de la tecnología,
+  seguridad digital y bienestar en internet, puedes consultar los
+  siguientes recursos educativos.
+  </p>
+  <div class="recursos-grid">
+   <div class="recurso-card">
+
+    <h3>Uso responsable de internet</h3>
+    <p>
+    Información y recomendaciones sobre cómo utilizar internet
+    de manera segura y consciente.
+    </p>
+    <a href="https://www.unicef.org/cuba/midete-uso-responsable-redes-sociales" target="_blank" class="btn-recurso">
+    Ver recurso
+    </a>
+
+   </div>
+   <div class="recurso-card">
+
+    <h3>Seguridad digital</h3>
+    <p>
+    Aprende a proteger tus cuentas, contraseñas y datos personales
+    en el entorno digital.
+    </p>
+    <p></p>
+    <a href="https://protecciondatos-lopd.com/empresas/seguridad-digital/" target="_blank" class="btn-recurso">
+    Ver recurso
+    </a>
+   </div>
+
+   <div class="recurso-card">
+    <h3>Salud mental y tecnología</h3>
+    <p>
+    Consejos y estudios sobre el impacto del uso excesivo de
+    pantallas en la salud mental.
+    </p>
+    <a href="https://www.youtube.com/watch?v=Yc-1BOcNtc0" target="_blank" class="btn-recurso">
+    Ver recurso
+    </a>
+   </div>
+
+   <div class="recurso-card">
+    <h3>Prevención del ciberacoso</h3>
+    <p>
+    Recursos para identificar, prevenir y actuar frente al
+    ciberacoso en redes sociales.
+    </p>
+    <a href="https://www.youtube.com/watch?v=Gfsuj6wlg8Y" target="_blank" class="btn-recurso">
+    Ver recurso
+    </a>
+   </div>
+
+   <div class="recurso-card">
+    <h3>Educación digital</h3>
+    <p>
+    Plataformas educativas que enseñan sobre cultura digital
+    responsable y ciudadanía digital.
+    </p>
+    <p></p>
+    <a href="https://convivenciadigital.cl/7-sitios-web-que-ensenan-sobre-ciudadania-digital/" target="_blank" class="btn-recurso">
+    Ver recurso
+    </a>
+
+   </div>
+  </div>
+ </div>
+
+</div>
+<footer>
+ <p>Derechos de autor &copy; 2026 - Proyecto Social: Cultura digital responsable</p>
+</footer>
+
+<div class="floating-social">
+ <a href="hhttps://www.facebook.com/groups/2829084200590800" target="_blank">
+  <i class="fab fa-facebook-f"></i>
+ </a>
+ <a href="https://www.instagram.com/culturadigitalmcr/" target="_blank">
+  <i class="fab fa-instagram"></i>
+ </a>
+</div>
+
+<script>
+
+document.addEventListener("DOMContentLoaded",function(){
+
+ var slides = document.querySelector(".slides");
+ var slide = document.querySelectorAll(".slide");
+ var index = 0;
+ setInterval(function(){
+  index++;
+  if(index >= slide.length){
+   index = 0;
+  }
+  slides.style.transform = "translateX(-"+(index*100)+"%)";
+ },3000);
+});
+
+function toggleMenu(){
+ var menu = document.getElementById("navMenu");
+ menu.classList.toggle("responsive");
+}
+</script>
+
+<a href="index.html" class="btn-inicio">
+ <i class="fas fa-arrow-up"></i>
+</a>
+
+</body>
+</html>
